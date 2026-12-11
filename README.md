@@ -12,7 +12,7 @@ A research prototype for a predictive analytics dashboard designed to support ea
 
 🗂️ Dataset Used
 The analysis used the Heart Disease Classification Dataset from Kaggle. The dataset contains 1319 patient samples with nine fields. Eight fields are inputs: age, gender (0 for female and 1 for male), heart rate (impluse), systolic blood pressure (pressurehight), diastolic blood pressure (pressurelow), blood sugar (glucose), CK-MB (kcm) and test troponin (troponin). The ninth field is the output which is the presence of a heart attack (class). The class has two categories. Negative means no heart attack and positive means a heart attack. The data supports early detection work because it holds the clinical factors that contribute to a heart attack.
-🔗 Heart Disease Dataset  https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
+🔗 [Heart Disease Dataset](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)
 
 🛠️ Tools Used
 Figma – High-fidelity interactive prototype
@@ -23,6 +23,8 @@ Draw.io – System architecture and use case diagrams
 📂 Project Artifacts
 Link: [Research Report](https://docs.google.com/document/d/1s6arfZIvop7PjQPVf0Gq4zCk7u-BShXx/edit?usp=sharing&ouid=117755646174754839430&rtpof=true&sd=true)
 
+[Click here to view the LIVE Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/reports/d4b68b58-c54c-4f72-a8d5-74376913d501?ctid=b940c149-91b7-4bcf-ba2c-0db8d817196d&pbi_source=linkShare)
+
 👤 My Contributions
 Designed the high-fidelity Figma prototype
 Conducted quantitative analysis of cardiovascular datasets
@@ -31,5 +33,5 @@ Created use case diagrams, ERD, and system architecture
 Produced the comprehensive research report
 
 🔗 Connect with Me
-LinkedIn: https://www.linkedin.com/in/selloaneletsoara
-GitHub Portfolio: https://github.com/Dev-releh
+[LinkedIn](https://www.linkedin.com/in/selloaneletsoara)
+[GitHub Portfolio:](https://github.com/Dev-releh)
