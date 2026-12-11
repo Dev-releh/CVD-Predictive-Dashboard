@@ -1,5 +1,6 @@
-# 🫀 Predictive Analytics Dashboard – CVD Risk Detection (Research Prototype)
+# 🫀 Predictive Analytics Dashboard – CVD Risk Detection (Research Prototype) - Data Analysis Project
 
+![CUT Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Central_University_of_Technology_logo.svg/1200px-Central_University_of_Technology_logo.svg.png) 
 *(Central University of Technology, Free State)*
 
 ## 📌 Project Overview
@@ -45,6 +46,8 @@ The analysis used the Heart Disease Classification Dataset from Kaggle. The data
 *   Gathered user requirements through questionnaires
 *   Created use case diagrams, ERD, and system architecture
 *   Produced the comprehensive research report
+
+This project was completed as part of my Data Analysis portfolio development.
 
 ## 🔗 Connect with Me
 💼 **[LinkedIn Profile](https://www.linkedin.com/in/selloaneletsoara)**
